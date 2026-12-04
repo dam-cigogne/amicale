@@ -1,0 +1,11 @@
+Fabrication du 04/12/2026 08:18 UTC – run 1 – résultat : success
+build-tools : /usr/local/lib/android/sdk/build-tools/37.0.0
+plateforme  : /usr/local/lib/android/sdk/platforms/android-37.2-beta3/android.jar
+version     : 1.1
+Note: src/fr/esta/amicale/ecran/MainActivity.java uses or overrides a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+V3.0 Signer: certificate DN: CN=Amicale Ecran
+V3.0 Signer: certificate SHA-256 digest: 4342ecd3d7588e5d23415bd80a5b8c8ce9762b998ab6f4d906e56dd0cc1a0cbc
+V3.0 Signer: certificate SHA-1 digest: ea987180a9d980edd95c0036c63cffe45b766497
+-rw-r--r-- 1 runner runner 45636 Dec  4 08:18 ../ecran.apk
+OK : appli fabriquée
